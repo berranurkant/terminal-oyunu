@@ -1,0 +1,14 @@
+/Users/berra/Documents/site/terminal-oyunu/bin/Debug/net10.0/terminal-oyunu
+/Users/berra/Documents/site/terminal-oyunu/bin/Debug/net10.0/terminal-oyunu.deps.json
+/Users/berra/Documents/site/terminal-oyunu/bin/Debug/net10.0/terminal-oyunu.runtimeconfig.json
+/Users/berra/Documents/site/terminal-oyunu/bin/Debug/net10.0/terminal-oyunu.dll
+/Users/berra/Documents/site/terminal-oyunu/bin/Debug/net10.0/terminal-oyunu.pdb
+/Users/berra/Documents/site/terminal-oyunu/obj/Debug/net10.0/terminal-oyunu.GeneratedMSBuildEditorConfig.editorconfig
+/Users/berra/Documents/site/terminal-oyunu/obj/Debug/net10.0/terminal-oyunu.AssemblyInfoInputs.cache
+/Users/berra/Documents/site/terminal-oyunu/obj/Debug/net10.0/terminal-oyunu.AssemblyInfo.cs
+/Users/berra/Documents/site/terminal-oyunu/obj/Debug/net10.0/terminal-oyunu.csproj.CoreCompileInputs.cache
+/Users/berra/Documents/site/terminal-oyunu/obj/Debug/net10.0/terminal-oyunu.dll
+/Users/berra/Documents/site/terminal-oyunu/obj/Debug/net10.0/refint/terminal-oyunu.dll
+/Users/berra/Documents/site/terminal-oyunu/obj/Debug/net10.0/terminal-oyunu.pdb
+/Users/berra/Documents/site/terminal-oyunu/obj/Debug/net10.0/terminal-oyunu.genruntimeconfig.cache
+/Users/berra/Documents/site/terminal-oyunu/obj/Debug/net10.0/ref/terminal-oyunu.dll
